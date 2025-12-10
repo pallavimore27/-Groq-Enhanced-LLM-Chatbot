@@ -20,7 +20,7 @@ if "chat_history" not in st.session_state:
     st.session_state["chat_history"] = []
 
 # page title
-st.title("🤖 Groq LLaMA-3 ChatBot")
+st.title("🤖 Groq-Enhanced LLM Chatbot")
 
 # let user pick model from sidebar
 st.sidebar.header("⚙️ Settings")
